@@ -125,6 +125,15 @@ but the honest conclusion: do not go live. The harness's value was never
 profit — it was that the truth arrived in weeks of paper instead of
 months of real losses.
 
+## Disclaimer
+
+This software is research and educational tooling. It is **not financial
+advice** and not a recommendation to trade any instrument. Anything this
+harness reports — including simulated or historical results — is not
+indicative of future outcomes. Trading involves risk of loss; do not rely
+on this software for investment decisions. See [LICENSE](LICENSE) for the
+full no-warranty terms.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
