@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strategy-validation-harness"
+version = "1.0.0"
+description = "Validate trading rules against measured costs, band-conditional acceptance, and pre-registered statistics. Stdlib-only."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+validation-harness = "validation_harness.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["validation_harness*"]
